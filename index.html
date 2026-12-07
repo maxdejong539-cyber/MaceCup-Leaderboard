@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>MaceCup Leaderboard</title>
-  <script src="https://jsdelivr.net"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
   <style>
     body {
       background-color: #0f172a;
@@ -61,7 +61,7 @@
   <div class="board" id="leaderboard">Loading leaderboard...</div>
 
   <script>
-    const SUPABASE_URL = "https://supabase.co";
+    const SUPABASE_URL = "https://vbnxdbapaaibkwhvlnto.supabase.co";
     const SUPABASE_ANON_KEY = "sb_publishable_Mpka-cB4bVTYgLJPkr91CQ_wXBXxiMc";
 
     const db = supabase.createClient(SUPABASE_URL, SUPABASE_ANON_KEY);
